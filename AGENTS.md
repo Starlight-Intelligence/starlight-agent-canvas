@@ -42,3 +42,9 @@ A World Canvas world (for example Arcanea) is one graph of typed nodes and edges
 - Regions: read by region or bounds with `get_region` and a zoom `level`, never the whole world. Place nodes inside their region's bounds.
 - Attribution: the server stamps `createdBy` from the session. Do not put identity or secrets in tool arguments. Tokens come from environment variables, never literals.
 - Code: `packages/world-agents` holds the typed MCP client (`src/client`) and the canon proposal to draft PR pipeline (`src/canon-pr`). Test it with `pnpm --filter @starlight-agent-canvas/world-agents test`.
+
+## Skill spine
+
+Four owned skills are canonical in this repo's skill directory: `ambition` (Altitude/Depth/Range), `spec-spine` (only spec entry point), `outside-judge` (only authority on done; evidence ladder 0-5), `agent-loop` (PLAN -> BUILD -> VERIFY -> RECORD, state at `.loop/<slug>.md`).
+
+Upstream is vendored and pinned, not copied: `addyosmani/agent-skills` 0.6.19 and `cursor/plugins/pstack`. Routers `pstack` and `agent-skills` index them.
