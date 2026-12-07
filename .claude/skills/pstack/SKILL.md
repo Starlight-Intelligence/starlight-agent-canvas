@@ -16,9 +16,14 @@ an outside judge showing it works.
 
 **All skill bodies live outside the auto-loaded catalog**, at:
 
-    C:\Users\frank\.claude\skills-vendor\pstack\skills\<name>\SKILL.md
+    ${PSTACK_HOME:-~/.claude/skills-vendor/pstack}/skills/<name>/SKILL.md
 
 Read the file when the task matches. Do not guess at the content.
+
+On a machine that has no vendored copy, fetch it from the pinned mirror in the
+front matter (`https://github.com/backnotprop/pstack`) into that directory before
+using any skill below; the names and paths here are stable, the bodies are not
+vendored into this repository.
 
 ## The five rules that outrank everything else
 
