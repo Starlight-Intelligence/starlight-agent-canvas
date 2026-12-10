@@ -16,14 +16,14 @@
     "@starlight-agent-canvas/core": "workspace:*",
     "@starlight-agent-canvas/world": "workspace:*",
     "@xyflow/react": "^13.0.3",
-    "ai": "^7.0.186",
-    "lucide-react": "^1.84.0",
-    "next": "^16.4.6",
+    "ai": "^7.1.1",
+    "lucide-react": "^1.88.0",
+    "next": "^16.5.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
