@@ -15,20 +15,20 @@
   "dependencies": {
     "@starlight-agent-canvas/core": "workspace:*",
     "@starlight-agent-canvas/world": "workspace:*",
-    "@xyflow/react": "^13.0.3",
-    "ai": "^7.0.186",
-    "lucide-react": "^1.84.0",
-    "next": "^16.4.6",
+    "@xyflow/react": "^13.1.0",
+    "ai": "^7.1.17",
+    "lucide-react": "^1.94.0",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.66.1",
     "@tailwindcss/postcss": "^4.3.5",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "autoprefixer": "^10.7.1",
-    "postcss": "^8.5.34",
+    "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   }
